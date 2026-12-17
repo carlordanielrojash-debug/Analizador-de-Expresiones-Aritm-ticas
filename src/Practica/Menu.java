@@ -1,12 +1,4 @@
-/*
- * Instituto Tecnologico Superior de Tacambaro
- * Ingenieria en sistemas computacionales
- * Lenguajes y Autómatas II, 7 semestre
- * Profesor: Oscar Alvarez Arriaga
- * Alumno: Carlos Daniel Rojas Hernandez
- * No Control: 23940012
- * Descripción: Menu/Programa para realizar las tareas de poner parentesis a una expresion aritmetica, arbol binario, recorridos (PreOrden, InOrden y PostOrden) y cuadruplo
- */
+
 package Practica;
 
 import java.awt.GridBagConstraints;
